@@ -1,0 +1,8 @@
+CREATE TABLE dato (
+  id SERIAL PRIMARY KEY,
+  name VARCHAR(100)
+);
+
+INSERT INTO dato (name) VALUES ('FREDY'), ('QUEJ');
+
+
